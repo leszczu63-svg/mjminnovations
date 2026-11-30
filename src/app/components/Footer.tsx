@@ -58,9 +58,9 @@ export function Footer() {
                 </Link>
               </li>
               <li>
-                <a href="#" className="hover:text-blue-400 transition">
+                <Link to="/polityka-prywatnosci" className="hover:text-blue-400 transition">
                   {t('footer.privacy')}
-                </a>
+                </Link>
               </li>
             </ul>
           </div>

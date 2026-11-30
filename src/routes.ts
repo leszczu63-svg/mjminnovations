@@ -47,6 +47,7 @@ export default [
   route("/museum", "./app/pages/MuseumPage.tsx"),
   route("/office", "./app/pages/OfficePage.tsx"),
   route("/process", "./app/pages/ProcessPage.tsx"),
-  route("/technology", "./app/pages/TechnologyPage.tsx")
+  route("/technology", "./app/pages/TechnologyPage.tsx"),
+  route("/polityka-prywatnosci", "./app/pages/PrivacyPolicyPage.tsx")
   ]),
 ] satisfies RouteConfig;

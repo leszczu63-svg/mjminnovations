@@ -176,7 +176,7 @@ export const translations = {
     "form.submit": "Wyślij Zapytanie",
 
     "footer.desc": "Lider systemów ochrony wejść dla obiektów komercyjnych. Technologie wspierające Facility Management.",
-    "footer.privacy": "Polityka Prywatności",
+    "footer.privacy": "Polityka prywatności",
     "footer.copyright": "© 2026 MJM Innovations. Wszelkie prawa zastrzeżone."
   },
   en: {
